@@ -1,0 +1,106 @@
+<!--
+  TASLAK - yayindan once hukuki inceleme onerilir.
+  (DRAFT - legal review is recommended before publishing.)
+  Placeholders to fill: Runki Team, support@runki.example, Google Cloud (EU), 10 December 2026, 30.
+  Served by the backend at: /privacy   (Turkish version: /privacy/tr, web deletion: /account-deletion)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runki - Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #1c1c1e; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { color: #d92d20; font-size: 1.7rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e5e5ea; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.93rem; }
+  th, td { border: 1px solid #d1d1d6; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f2f2f7; }
+  a { color: #d92d20; }
+  .note { background: #fff4f2; border-left: 4px solid #d92d20; padding: 8px 12px; margin: 12px 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111; color: #eee; }
+    th { background: #222; } th, td { border-color: #444; } h2 { border-color: #333; }
+    .note { background: #2a1512; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Runki Privacy Policy</h1>
+<p>Effective date: 10 December 2026 &middot; Türkçe: <a href="/privacy/tr">Gizlilik ve KVKK Aydınlatma Metni</a></p>
+
+<p>Runki ("the app") lets you pick two points on a map and run anywhere in the real world while your real running distance is applied as progress along the virtual line between those points. This policy explains what personal data we process, why, who receives it, how long we keep it and what your rights are.</p>
+
+<h2>1. Who is responsible</h2>
+<p>The data controller is <strong>Runki Team</strong> ("we"). Contact: <a href="mailto:support@runki.example">support@runki.example</a>.</p>
+
+<h2>2. Data we collect and why</h2>
+<table>
+<tr><th>Data</th><th>When / how</th><th>Purpose</th><th>Legal basis</th></tr>
+<tr><td>E-mail address, display name</td><td>You provide them when you sign up, or Google provides them when you sign in with Google (Android).</td><td>Create and identify your account, send verification and password reset codes.</td><td>Performance of the contract (providing the app); legal obligations</td></tr>
+<tr><td>Password (stored only as a one-way bcrypt hash)</td><td>E-mail/password sign-up.</td><td>Authenticate you. We cannot read your password.</td><td>Performance of the contract</td></tr>
+<tr><td>Google account identifier and profile photo URL</td><td>Only if you use "Sign in with Google" (Android). We verify the Google ID token on our server.</td><td>Link your Google account to your Runki account and show your avatar.</td><td>Performance of the contract</td></tr>
+<tr><td>Routes: route name, start and end points (latitude/longitude and place labels), current position on the virtual line, completed distance, total distance, completion status</td><td>You create a route by searching for places or picking points on the map.</td><td>Draw your route and track your virtual progress.</td><td>Performance of the contract</td></tr>
+<tr><td>Runs: distance, active duration, start time, end time, a random run identifier</td><td>Sent by the app when you finish a run (or later, if you were offline).</td><td>Add your distance to your route, show history, statistics, streaks and best pace; prevent duplicate submissions.</td><td>Performance of the contract</td></tr>
+<tr><td>Session data: hashed refresh token, expiry time, the app/device "user agent" text</td><td>Created when you sign in.</td><td>Keep you signed in securely and let us revoke sessions.</td><td>Performance of the contract; legitimate interest (security)</td></tr>
+<tr><td>One-time e-mail codes (stored as hashes), attempt counters</td><td>When you verify your e-mail or reset your password.</td><td>Verify ownership of your e-mail address; prevent abuse.</td><td>Performance of the contract; legitimate interest (security)</td></tr>
+<tr><td>Technical data such as IP address</td><td>Processed transiently by our server and hosting provider when your app connects.</td><td>Operate the service, rate limiting, abuse and attack prevention.</td><td>Legitimate interest (security and reliability)</td></tr>
+</table>
+
+<h3>Your location</h3>
+<div class="note">
+<strong>Your GPS track is not sent to our servers.</strong> While you run, the app reads your device location (including in the background while the screen is off, with a notification shown on Android) only to calculate how far you ran. Raw GPS points are processed on your device. The app keeps a small amount of in-progress run state (for example your last position and elapsed distance) in local app storage so a run can be recovered after a crash; this stays on your device and is removed when the run ends or you sign out/delete the account. Only the final distance, duration and start/end times of a run are uploaded. We do not use your location for advertising, and we do not sell it.
+</div>
+<p>You can deny or revoke location permission in your device settings. Without it the app cannot measure runs. The app does not collect location in the background unless you start a run.</p>
+
+<h3>Place search and map picking</h3>
+<p>When you search for a place or tap the map to choose a route point, the text you typed (or the coordinates you picked) is sent to our server, which forwards it to the OpenStreetMap Nominatim geocoding service to get place names and coordinates. Our server sends its own identification, not your account details or your device IP address. Results are cached in server memory for up to 24 hours.</p>
+
+<h3>What we do not do</h3>
+<ul>
+<li>No advertising, no ad SDKs, no cross-app tracking and no analytics or crash-reporting SDKs in the app.</li>
+<li>We do not sell personal data and do not use it for automated decisions that significantly affect you.</li>
+<li>We do not read your contacts, photos or microphone.</li>
+</ul>
+
+<h2>3. Who receives data (third parties) and international transfers</h2>
+<table>
+<tr><th>Recipient</th><th>Data</th><th>Why</th><th>Location</th></tr>
+<tr><td>Hosting provider: Google Cloud (EU)</td><td>All server-side data listed above</td><td>Runs our API and database (processor)</td><td>Google Cloud (EU)</td></tr>
+<tr><td>Google (Gmail SMTP)</td><td>Your e-mail address and the code e-mail content</td><td>Delivers verification and password reset e-mails</td><td>Google data centres (outside Türkiye)</td></tr>
+<tr><td>Google (Sign in with Google, Android only)</td><td>Google authenticates you and shares your e-mail, name, photo URL, account identifier with us</td><td>Sign-in</td><td>Outside Türkiye</td></tr>
+<tr><td>Google Maps SDK (Android) / Apple Maps (iOS)</td><td>Map requests made by your device (e.g. IP address, viewed area) go directly from your device to the map provider under its own privacy policy</td><td>Display maps</td><td>Outside Türkiye</td></tr>
+<tr><td>OpenStreetMap Foundation (Nominatim)</td><td>Place search text and picked coordinates (no account details)</td><td>Place search and place names</td><td>Outside Türkiye</td></tr>
+</table>
+<p>Because some recipients are outside Türkiye, your data may be transferred abroad. For users in Türkiye we do this under Article 9 of Law No. 6698 (KVKK) using the safeguards it allows (such as standard contractual clauses or an adequacy decision) and, where applicable, the recipient's own data-protection terms. Details are in the <a href="/privacy/tr">Turkish notice</a>. We may disclose data if required by law or a competent authority.</p>
+
+<h2>4. Retention and deletion</h2>
+<ul>
+<li><strong>While your account is active</strong> we keep your account, routes and runs.</li>
+<li><strong>Account deletion:</strong> you can delete your account in the app (Profile &rarr; Delete account) or on the web at <a href="/account-deletion">/account-deletion</a>. The account is deactivated <strong>immediately</strong> (you are signed out everywhere) and <strong>permanently deleted after 14 days</strong>: profile, routes, runs, sessions and pending e-mail codes. Contact us within the 14 days if you made a mistake.</li>
+<li>Backups: encrypted or access-restricted backups, if any, are overwritten within 30 days after deletion.</li>
+<li>Sessions (refresh tokens) expire after 30 days; one-time e-mail codes expire within minutes and are removed with the account.</li>
+<li>We may retain limited data longer only where the law requires it (for example responding to legal requests); we will tell you what is kept.</li>
+</ul>
+
+<h2>5. Your rights and how to exercise them</h2>
+<p>Under KVKK Article 11 (and, where applicable, similar laws) you may: learn whether your data is processed and request information; learn the purpose and whether it is used accordingly; learn the third parties it is transferred to in Türkiye or abroad; request correction; request deletion or destruction; request notification of these actions to third parties; object to outcomes produced exclusively by automated analysis; and claim compensation for damage from unlawful processing. You may also withdraw any consent you gave at any time.</p>
+<p>How: in the app you can see and edit your name and routes, and delete your account. For any other request e-mail <a href="mailto:support@runki.example">support@runki.example</a> from the e-mail address registered to your account. We reply within 30 days. You may also complain to the Turkish Personal Data Protection Authority (KVKK, <a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>), or your local data-protection authority.</p>
+
+<h2>6. Security</h2>
+<p>Connections use HTTPS, passwords are stored as bcrypt hashes, session tokens are stored hashed, API access is rate-limited and users can only access their own data. No system is perfectly secure; if a breach affecting you occurs we will notify you and the authorities as the law requires.</p>
+
+<h2>7. Children</h2>
+<p>Runki is not directed to children under 13 and we do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p>
+
+<h2>8. Changes</h2>
+<p>We may update this policy. The effective date above shows the latest version; for material changes we will notify you in the app or by e-mail.</p>
+
+<h2>9. Contact</h2>
+<p>Runki Team &middot; <a href="mailto:support@runki.example">support@runki.example</a><br>
+Delete your account on the web: <a href="/account-deletion">/account-deletion</a></p>
+
+</body>
+</html>

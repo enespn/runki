@@ -1,0 +1,93 @@
+<!--
+  TASLAK - yayindan once hukuki inceleme onerilir.
+  Doldurulacak yer tutucular: Runki Team, support@runki.example, Google Cloud (EU), 10 Aralık 2026, 30.
+  Backend tarafindan sunulacak adres: /privacy/tr  (Ingilizce: /privacy, web'den silme: /account-deletion)
+-->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runki - Gizlilik ve KVKK Aydınlatma Metni</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #1c1c1e; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { color: #d92d20; font-size: 1.7rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e5e5ea; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.93rem; }
+  th, td { border: 1px solid #d1d1d6; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f2f2f7; }
+  a { color: #d92d20; }
+  .note { background: #fff4f2; border-left: 4px solid #d92d20; padding: 8px 12px; margin: 12px 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111; color: #eee; }
+    th { background: #222; } th, td { border-color: #444; } h2 { border-color: #333; }
+    .note { background: #2a1512; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Runki Gizlilik Politikası ve Kişisel Verilerin Korunması Aydınlatma Metni</h1>
+<p>Yayın tarihi: 10 Aralık 2026 &middot; English: <a href="/privacy">Privacy Policy</a></p>
+
+<p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") m.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ kapsamında hazırlanmıştır. Runki, haritada seçtiğiniz iki nokta arasında sanal bir çizgi çizer; gerçek dünyada koştuğunuz mesafe bu çizgi üzerinde ilerleme olarak sayılır.</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>Veri sorumlusu: <strong>Runki Team</strong>. İletişim: <a href="mailto:support@runki.example">support@runki.example</a>.</p>
+
+<h2>2. İşlenen kişisel veriler, amaçlar ve hukuki sebepler</h2>
+<table>
+<tr><th>Veri kategorisi</th><th>İşlenen veri</th><th>Amaç</th><th>Hukuki sebep (KVKK m.5)</th></tr>
+<tr><td>Kimlik / iletişim</td><td>E-posta adresi, ad (görünen ad)</td><td>Hesap oluşturma ve doğrulama, doğrulama ve şifre sıfırlama kodlarının gönderimi</td><td>Sözleşmenin kurulması veya ifası (m.5/2-c)</td></tr>
+<tr><td>Hesap güvenliği</td><td>Şifre (yalnızca tek yönlü bcrypt özeti olarak; şifrenizi okuyamayız); oturum kayıtları (özetlenmiş yenileme belirteci, geçerlilik süresi, uygulama/cihaz "user agent" metni); e-posta kodlarının özetleri ve deneme sayıları; IP adresi (sunucu/barındırma sağlayıcısı tarafından anlık işlenir)</td><td>Kimlik doğrulama, oturumu güvenli sürdürme, kötüye kullanım ve saldırıların önlenmesi</td><td>Sözleşmenin ifası (m.5/2-c); meşru menfaat - bilgi güvenliği (m.5/2-f)</td></tr>
+<tr><td>Google ile giriş (yalnızca Android)</td><td>Google hesap tanımlayıcısı, e-posta, ad, profil fotoğrafı bağlantısı (URL)</td><td>Google hesabınızla giriş ve avatar gösterimi</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
+<tr><td>Rota bilgisi</td><td>Rota adı, başlangıç ve bitiş noktaları (enlem/boylam ve yer etiketleri), sanal çizgi üzerindeki güncel konum, tamamlanan ve toplam mesafe, tamamlanma durumu</td><td>Rotanın çizilmesi ve sanal ilerlemenin takibi</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
+<tr><td>Koşu kaydı</td><td>Mesafe, aktif süre, başlangıç ve bitiş zamanı, rastgele koşu kimliği</td><td>Mesafenin rotaya eklenmesi, geçmiş, istatistik, seri ve en iyi tempo gösterimi, mükerrer gönderimin önlenmesi</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
+</table>
+
+<div class="note">
+<strong>Konum verisi:</strong> Koşu sırasında cihazınızın konumu (ekran kapalıyken arka planda da; Android'de bildirimle) yalnızca kat ettiğiniz mesafeyi hesaplamak için cihazınızda kullanılır. <strong>GPS izi/ham konum noktaları sunucularımıza gönderilmez.</strong> Koşunun devam ettiği süre boyunca, uygulamanın çökmesi halinde koşuyu kurtarabilmek için küçük bir durum bilgisi (son konum, ilerleyen mesafe vb.) yalnızca cihazın yerel depolamasında tutulur; koşu bitince/çıkış veya hesap silme sonrasında temizlenir. Sunucuya yalnızca koşunun nihai mesafesi, süresi ile başlangıç/bitiş zamanı iletilir. Konum izni cihaz ayarlarından dilediğiniz zaman kapatılabilir; bu durumda uygulama koşu ölçemez.
+</div>
+
+<p><strong>Yer arama:</strong> Yer ararken yazdığınız metin veya haritadan seçtiğiniz koordinatlar sunucumuz aracılığıyla OpenStreetMap Nominatim hizmetine iletilir. Bu istekte hesap bilgileriniz ve cihazınızın IP adresi iletilmez; sunucumuzun kendi tanımlayıcısı kullanılır. Sonuçlar en çok 24 saat sunucu belleğinde önbelleğe alınır.</p>
+<p><strong>Reklam ve izleme yoktur:</strong> Uygulamada reklam, çapraz uygulama izleme, analitik veya çökme raporlama SDK'sı bulunmaz. Verilerinizi satmayız ve profilleme amaçlı kullanmayız.</p>
+
+<h2>3. Verilerin aktarıldığı taraflar ve yurt dışına aktarım</h2>
+<table>
+<tr><th>Alıcı</th><th>Aktarılan veri</th><th>Amaç</th><th>Konum</th></tr>
+<tr><td>Barındırma sağlayıcısı: Google Cloud (EU)</td><td>Sunucu tarafında tutulan tüm veriler</td><td>API ve veritabanının çalıştırılması (veri işleyen)</td><td>Google Cloud (EU)</td></tr>
+<tr><td>Google (Gmail SMTP)</td><td>E-posta adresiniz ve kod e-postasının içeriği</td><td>Doğrulama/şifre sıfırlama e-postası gönderimi</td><td>Yurt dışı</td></tr>
+<tr><td>Google (Google ile giriş, yalnızca Android)</td><td>Google; e-posta, ad, fotoğraf bağlantısı ve hesap tanımlayıcısını bize iletir</td><td>Giriş</td><td>Yurt dışı</td></tr>
+<tr><td>Google Maps SDK (Android) / Apple Haritalar (iOS)</td><td>Harita istekleri (ör. IP adresi, görüntülenen alan) doğrudan cihazınızdan harita sağlayıcısına gider; sağlayıcının kendi gizlilik politikası geçerlidir</td><td>Harita gösterimi</td><td>Yurt dışı</td></tr>
+<tr><td>OpenStreetMap Vakfı (Nominatim)</td><td>Yer arama metni ve seçilen koordinatlar (hesap bilgisi yok)</td><td>Yer arama</td><td>Yurt dışı</td></tr>
+</table>
+<p><strong>Yurt dışına aktarım:</strong> Yukarıdaki alıcıların bir kısmı Türkiye dışındadır. Aktarımlar KVKK m.9 uyarınca; yeterlilik kararı bulunması halinde buna, bulunmaması halinde Kanun'da öngörülen uygun güvencelere (ör. Kurul tarafından yayımlanan standart sözleşmeler) dayanılarak yapılır. Aktarımlar hizmetin sunulması için gerekli olan, düzenli işleyişe bağlı aktarımlardır. Yasal yükümlülük halinde yetkili kamu kurumlarına bilgi verilebilir.</p>
+
+<h2>4. Toplama yöntemi</h2>
+<p>Veriler; mobil uygulama üzerinden doğrudan sizin girdiğiniz bilgiler (kayıt, rota oluşturma), cihazınızın konum sensörü (yalnızca cihazda mesafe hesabı için), Google hesabınızla giriş yaptığınızda Google'dan alınan profil bilgileri ve uygulama–sunucu iletişimi yoluyla tamamen veya kısmen otomatik yollarla elde edilir.</p>
+
+<h2>5. Saklama ve imha</h2>
+<ul>
+<li>Verileriniz hesabınız aktif olduğu sürece saklanır.</li>
+<li><strong>Hesap silme:</strong> Uygulamadan (Profil &rarr; Hesabı sil) veya <a href="/account-deletion">/account-deletion</a> adresinden talep edebilirsiniz. Hesap <strong>hemen pasife alınır</strong> (tüm cihazlardan çıkış yapılır) ve <strong>14 gün sonra kalıcı olarak silinir</strong>: profil, rotalar, koşular, oturumlar ve bekleyen e-posta kodları. 14 gün içinde yanlışlıkla silme durumunda bize yazabilirsiniz.</li>
+<li>Yedekler (varsa) silmeden sonra en geç 30 gün içinde yok olur.</li>
+<li>Oturum belirteçleri 30 gün sonra geçerliliğini yitirir; e-posta kodları kısa sürede sona erer.</li>
+<li>Yasal bir saklama yükümlülüğü doğarsa ilgili veri yalnızca bu süre kadar saklanır.</li>
+</ul>
+
+<h2>6. KVKK m.11 kapsamındaki haklarınız</h2>
+<p>Veri sahibi olarak şunları yapabilirsiniz: (a) kişisel verinizin işlenip işlenmediğini öğrenme; (b) işlenmişse buna ilişkin bilgi talep etme; (c) işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme; (ç) yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; (d) eksik veya yanlış işlenmişse düzeltilmesini isteme; (e) m.7 çerçevesinde silinmesini veya yok edilmesini isteme; (f) (d) ve (e) kapsamındaki işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme; (g) münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç doğmasına itiraz etme; (ğ) kanuna aykırı işleme nedeniyle zarara uğramanız halinde zararın giderilmesini talep etme.</p>
+
+<h2>7. Başvuru yolu</h2>
+<p>Taleplerinizi, hesabınıza kayıtlı e-posta adresinden <a href="mailto:support@runki.example">support@runki.example</a> adresine yazılı olarak iletebilirsiniz (adınız, talebiniz ve hesabınızı doğrulayacak bilgi). Başvurunuz, talebin niteliğine göre en geç <strong>30 gün</strong> içinde ücretsiz sonuçlandırılır; işlemin ayrıca maliyet gerektirmesi halinde Kurul'un belirlediği tarife uygulanabilir. Yanıttan memnun kalmazsanız Kişisel Verileri Koruma Kurumu'na (<a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>) şikâyette bulunabilirsiniz.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Runki 13 yaşın altındaki çocuklara yönelik değildir; bilerek onların verilerini toplamayız. Bir çocuğun veri paylaştığını düşünüyorsanız bize yazın, silelim.</p>
+
+<h2>9. Değişiklikler</h2>
+<p>Bu metin güncellenebilir; güncel sürüm bu sayfadadır, önemli değişiklikler uygulama içinde veya e-posta ile duyurulur.</p>
+
+<p>Runki Team &middot; <a href="mailto:support@runki.example">support@runki.example</a> &middot; Web'den hesap silme: <a href="/account-deletion">/account-deletion</a></p>
+
+</body>
+</html>

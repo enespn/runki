@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Expo / Android / iOS
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/local.properties
+mobile/ios/Pods/
+mobile/ios/build/
+*.apk
+*.aab
+*.jks
+*.keystore

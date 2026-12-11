@@ -1,0 +1,32 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      // Dev client for local development (internal install). Uses the "development" EAS environment.
+      "developmentClient": true,
+      "distribution": "internal",
+      "environment": "development",
+      "android": { "buildType": "apk" }
+    },
+    "preview": {
+      // Our own pre-release tests: installable Android APK, production-like. Uses the "preview" EAS
+      // environment (EXPO_PUBLIC_API_URL -> staging/prod backend, GOOGLE_MAPS_ANDROID_API_KEY, ...).
+      "distribution": "internal",
+      "environment": "preview",
+      "android": { "buildType": "apk" }
+    },
+    "production": {
+      // Store builds: Android AAB (Play) and iOS (App Store / TestFlight). Uses the "production" EAS
+      // environment: EXPO_PUBLIC_API_URL must be the public HTTPS backend URL.
+      "environment": "production",
+      "autoIncrement": true,
+      "android": { "buildType": "app-bundle" }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
